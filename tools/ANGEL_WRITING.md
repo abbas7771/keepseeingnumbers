@@ -22,7 +22,7 @@ A number is "done" once `content/angels/<n>.json` exists.
  "steps":["Three short imperative steps","...","..."]}
 ```
 
-3. Run `python3 tools/compose_angels.py` (assigns publish dates, 10/day after the last scheduled date),
+3. Run `python3 tools/compose_angels.py` (assigns publish dates, 20/day after the last scheduled date),
    then `python3 tools/build_angels.py` (builds only pages whose date has arrived).
 4. Commit on a branch `angel-batch-<k>` and open a PR to main. The daily workflow `angels-daily` publishes them.
 
