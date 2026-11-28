@@ -3,7 +3,7 @@ import glob, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "content/angels")
 RAW = os.path.join(OUT, "_raw")
-PER_DAY = 10
+PER_DAY = 20
 FIELDS = ["tag","keyword","lead","meaning","single","couple","twin","career","spirit","steps"]
 
 LEGACY = ["000","111","222","333","444","555","666","777","888","999","1111","1212","1010","1234","2222"]
